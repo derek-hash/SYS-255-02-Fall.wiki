@@ -1,3 +1,19 @@
+A network protocol defines rules and conventions for communication between network devices.
+	Includes: - Mechanisms for devices to identify and make connections with each other
+Formatting rules that specify how data is packaged into messages.
+Rules on how those data “packages” are sent and received.
+
+Network Layering Models
+The fundamental abstraction used to collect protocols into a unified whole is known as a layering model.
+Why use layers? :
+To concentrate on one aspect of communication at a given time.
+Dividing protocols into layers helps both protocol designers and implementers manage 
+
+
+
+***
+
+
 **Protocol Model** - This model matches the structure of a particular protocol suite. For example: the TCP/IP model.
 **Reference Model** - describes what has to be done at a particular layer, but not prescribing how it should be accomplished. For example, the OSI model.
 
@@ -49,4 +65,6 @@ Letter: what service to use
 USPS
 UPS
 FedEx
+
+
 
