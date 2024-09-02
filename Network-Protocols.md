@@ -1,5 +1,5 @@
-A network protocol defines rules and conventions for communication between network devices.
-	Includes: - Mechanisms for devices to identify and make connections with each other
+A **network protocol** defines rules and conventions for communication between network devices.
+	**Includes:** - Mechanisms for devices to identify and make connections with each other
 Formatting rules that specify how data is packaged into messages.
 Rules on how those data “packages” are sent and received.
 
