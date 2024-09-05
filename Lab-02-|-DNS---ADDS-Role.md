@@ -1,4 +1,4 @@
-                                                                 New Powershell Commands
+                                                         New Powershell Commands
 
 **nslookup** - This command performs a reverse dns query.
 
