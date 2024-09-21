@@ -1,0 +1,1 @@
+For serial ports, make sure to set the IP address to 1.1.1.0/30. For example on one router the ip address will be 1.1.1.1 and the subnet mask will be **255.255.255.252**. And on the other router that is connected to the first router with a serial connection will have the ip address of 1.1.1.2 and the subnet mask of **255.255.255.252**.
