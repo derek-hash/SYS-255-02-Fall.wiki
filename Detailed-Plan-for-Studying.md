@@ -14,7 +14,7 @@ _**IP Addresses:**_
 _**Services:**_
 
 **DHCP (Dynamic Host Configuration Protocol):** Automatically assigns IP addresses to devices.
-**DNS (Domain Name System):** Translates domain names (e.g., www.example.com) into IP addresses.
+**DNS (Domain Name System):** Translates domain names into IP addresses.
 **Web Services (HTTP/HTTPS):** Web servers that host websites or web applications.
 **File Services (FTP/SFTP):** Allow file transfers between devices.
 _**Cabling:**_
